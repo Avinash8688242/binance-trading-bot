@@ -1,0 +1,14 @@
+2026-03-08 10:26:01,625 | INFO | Logger initialized
+2026-03-08 10:26:02,031 | INFO | Placing MARKET order BTCUSDT BUY 0.001
+2026-03-08 10:43:15,598 | INFO | Logger initialized
+2026-03-08 10:43:16,042 | INFO | Placing MARKET order BTCUSDT BUY 0.001
+2026-03-08 10:44:10,279 | INFO | Logger initialized
+2026-03-08 10:44:10,599 | INFO | Placing MARKET order BTCUSDT BUY 0.001
+2026-03-08 10:46:00,293 | INFO | Logger initialized
+2026-03-08 10:46:00,581 | INFO | Placing MARKET order BTCUSDT BUY 0.002
+2026-03-08 10:46:01,246 | INFO | API Response: {'orderId': 12692529234, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJed0f57497637b4dd6418cb', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1772946961183}
+2026-03-08 10:46:16,599 | INFO | Logger initialized
+2026-03-08 10:46:16,806 | INFO | Placing LIMIT order BTCUSDT SELL 0.002 60000.0
+2026-03-08 10:47:44,108 | INFO | Logger initialized
+2026-03-08 10:47:44,433 | INFO | Placing LIMIT order BTCUSDT SELL 0.002 70000.0
+2026-03-08 10:47:44,812 | INFO | API Response: {'orderId': 12692558684, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJea9481211d2eac4ea0caeb', 'price': '70000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1772947064876}
